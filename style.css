@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: 'Share Tech Mono', monospace;
+  background: radial-gradient(circle at top left, #0d0d0d, #1a1a1a 60%, #000);
+  color: #00ffea;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* HEADER */
+header {
+  position: relative;
+  height: 35vh;
+  border-bottom: 4px solid #00ffea;
+  text-align: center;
+  background: linear-gradient(180deg, #0d0d0d, #111);
+  box-shadow: 0 0 20px #00ffee40;
+}
+
+h1 {
+  font-size: 4.5rem;
+  margin-top: 6rem;
+  color: #00ffea;
+  letter-spacing: 3px;
+  text-shadow: 0 0 10px #00ffee, 0 0 20px #00ffee;
+}
+
+.between {
+  font-size: 1.4rem;
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  color: #ccc;
+}
+
+.again {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+}
+
+/* MAIN */
+main {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 60vh;
+  padding: 0 3rem;
+}
+
+/* LEFT */
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.guess {
+  background: #000;
+  border: 3px solid #00ffee;
+  color: #00ffee;
+  font-size: 4.5rem;
+  width: 25rem;
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #00ffee50;
+}
+
+.guess:focus {
+  border-color: #ff0077;
+  box-shadow: 0 0 25px #ff0077;
+  outline: none;
+}
+
+/* BUTTONS */
+.btn {
+  background: linear-gradient(90deg, #00ffee, #ff0077);
+  color: #fff;
+  font-size: 1.8rem;
+  border: none;
+  padding: 1.2rem 3rem;
+  border-radius: 6px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #00ffee;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ff0077, 0 0 30px #00ffee;
+}
+
+/* RIGHT */
+.right {
+  font-size: 2rem;
+  color: #eee;
+}
+
+.message {
+  font-size: 2.2rem;
+  margin-bottom: 3rem;
+  color: #ff0077;
+  text-shadow: 0 0 8px #ff0077;
+}
+
+.label-score,
+.label-highscore {
+  margin-bottom: 2rem;
+  color: #00ffee;
+}
+
+/* NUMBER */
+.number {
+  background: linear-gradient(90deg, #ff0077, #00ffee);
+  color: #000;
+  font-size: 6rem;
+  font-weight: bold;
+  width: 18rem;
+  height: 9rem;
+  text-align: center;
+  line-height: 9rem;
+  border-radius: 1rem;
+  position: absolute;
+  bottom: -4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 30px #00ffee, 0 0 60px #ff0077;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  font-size: 1.4rem;
+  padding: 1.5rem 0;
+  background-color: #0a0a0a;
+  border-top: 2px solid #00ffee50;
+  color: #888;
+  letter-spacing: 1px;
+}
